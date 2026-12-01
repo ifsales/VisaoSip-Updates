@@ -1,21 +1,18 @@
 {
     "produto":  "VisaoSip",
-    "versao":  "1.0.0.0",
+    "versao":  "1.0.0.1",
     "data":  "2026-12-01",
-    "titulo":  "Visão SIP 1.0.0.0",
-    "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.0.0/VisaoSip_Setup_1.0.0.0.exe",
-    "arquivo":  "VisaoSip_Setup_1.0.0.0.exe",
-    "sha256":  "adf1eabbadc7aadcd8a6fd03fe960a1c00c23046d044be3616c9ed2e812dc77a",
+    "titulo":  "Visão SIP 1.0.0.1",
+    "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.0.1/VisaoSip_Setup_1.0.0.1.exe",
+    "arquivo":  "VisaoSip_Setup_1.0.0.1.exe",
+    "sha256":  "52b8b6643e433a0fb57dc9a5efa27ecc267f23fa2dbd6822fb50cb8d1ab0ecaa",
     "portable":  {
-                     "arquivo":  "VisaoSip_Portable_1.0.0.0.zip",
-                     "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.0.0/VisaoSip_Portable_1.0.0.0.zip",
-                     "sha256":  "e8932e6b9bb4165a9f9ff1a1a917b257f2eaede02873652fccb6d2de57088817"
+                     "arquivo":  "VisaoSip_Portable_1.0.0.1.zip",
+                     "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.0.1/VisaoSip_Portable_1.0.0.1.zip",
+                     "sha256":  "59f274073efccdaeae7e62a0750c8ff06ce2b1fcbbaf161c8002691d4f5b5b9e"
                  },
     "obrigatoria":  true,
     "descricao":  [
-                      "Atualização obrigatória: ao abrir, o Visão SIP baixa, confere e instala a versão nova sozinho",
-                      "Instalador (setup) e versão portable; VisaoSip.ini, sipcon.ini e Rastreios são preservados na atualização",
-                      "Clique na versão no rodapé para verificar atualizações",
-                      "A versão mostrada no rodapé passa a ser a do próprio executável"
+                      "Rastreio volta a funcionar no Firebird 2.5 (antes saía vazio com \"element log_errors is unknown\")"
                   ]
 }
