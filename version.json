@@ -1,18 +1,26 @@
 {
     "produto":  "VisaoSip",
-    "versao":  "1.0.0.1",
-    "data":  "2026-12-01",
-    "titulo":  "Visão SIP 1.0.0.1",
-    "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.0.1/VisaoSip_Setup_1.0.0.1.exe",
-    "arquivo":  "VisaoSip_Setup_1.0.0.1.exe",
-    "sha256":  "52b8b6643e433a0fb57dc9a5efa27ecc267f23fa2dbd6822fb50cb8d1ab0ecaa",
+    "versao":  "1.0.1.0",
+    "data":  "2026-12-02",
+    "titulo":  "Visão SIP 1.0.1.0",
+    "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.1.0/VisaoSip_Setup_1.0.1.0.exe",
+    "arquivo":  "VisaoSip_Setup_1.0.1.0.exe",
+    "sha256":  "ba8d32f7c93bad78cb12476d0927be89f3da225a5ae24a1d232a3934de663421",
     "portable":  {
-                     "arquivo":  "VisaoSip_Portable_1.0.0.1.zip",
-                     "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.0.1/VisaoSip_Portable_1.0.0.1.zip",
-                     "sha256":  "59f274073efccdaeae7e62a0750c8ff06ce2b1fcbbaf161c8002691d4f5b5b9e"
+                     "arquivo":  "VisaoSip_Portable_1.0.1.0.zip",
+                     "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.1.0/VisaoSip_Portable_1.0.1.0.zip",
+                     "sha256":  "6ee942d4044f63ec7189ee655f1e52bf8b0b58b91152dc21f32b32b1673d9bdd"
                  },
     "obrigatoria":  true,
     "descricao":  [
-                      "Rastreio volta a funcionar no Firebird 2.5 (antes saía vazio com \"element log_errors is unknown\")"
+                      "Achados separados em Programação, Ajuste no sistema, Atenção e Informativo (informativos ocultos, com opção para mostrar)",
+                      "Duplo clique ou Enter no achado abre a explicação: o que significa, onde pode dar problema, onde verificar e onde corrigir",
+                      "Passos de \"onde verificar\" clicáveis para marcar o que já foi conferido",
+                      "13º: aponta o teto que cortou a mais no adiantamento e não foi devolvido no fechamento",
+                      "13º: aponta o fixo com valor informado que ficou fora da base (13º não gerado)",
+                      "13º: aponta o evento levado inteiro no adiantamento que some do fechamento (ex.: pensão)",
+                      "Aponta valores gravados com fração de centavo (diferença de centavos na integração contábil)",
+                      "Pacote do chamado leva o fonte das procedures que não estão no SIPDEF",
+                      "Mensagens do SIP durante a gravação não se perdem mais em bases muito movimentadas"
                   ]
 }
