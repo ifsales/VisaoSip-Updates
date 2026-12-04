@@ -1,19 +1,22 @@
 {
     "produto":  "VisaoSip",
-    "versao":  "1.0.3.0",
+    "versao":  "1.0.4.0",
     "data":  "2026-12-04",
-    "titulo":  "Visão SIP 1.0.3.0",
-    "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.3.0/VisaoSip_Setup_1.0.3.0.exe",
-    "arquivo":  "VisaoSip_Setup_1.0.3.0.exe",
-    "sha256":  "6af401c13c9d151ffa68c533619fc283ae1ae42a2bbb774a35ae89d87b3cc214",
+    "titulo":  "Visão SIP 1.0.4.0",
+    "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.4.0/VisaoSip_Setup_1.0.4.0.exe",
+    "arquivo":  "VisaoSip_Setup_1.0.4.0.exe",
+    "sha256":  "88d46eeb3d245a477db4b3279a887387f6f9b14dda770e1c6a01ee16736c2a6e",
     "portable":  {
-                     "arquivo":  "VisaoSip_Portable_1.0.3.0.zip",
-                     "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.3.0/VisaoSip_Portable_1.0.3.0.zip",
-                     "sha256":  "ad0ddc94908c6d9edfcaa1fd215ab5db39ccf2f0ea3a543f0f453947e7895103"
+                     "arquivo":  "VisaoSip_Portable_1.0.4.0.zip",
+                     "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.4.0/VisaoSip_Portable_1.0.4.0.zip",
+                     "sha256":  "37664b8adee07b6e07fb8764f4f7ed4946ae568f3c115d4ae8384c12e036c02a"
                  },
     "obrigatoria":  true,
     "descricao":  [
-                      "Exportar relatórios roda em segundo plano: a tela não trava mais durante a exportação",
-                      "Janela de processamento na exportação, com a etapa atual (tabelas do SIP, desempenho do banco, relatórios, compactação) e o tempo decorrido"
+                      "A exportação não lê mais o SIPDEF.FDB: vai só a lista das procedures executadas (dados\\PROCEDURES.csv), o que deixava a exportação lenta por vários minutos",
+                      "Botão Cancelar na janela de processamento: interrompe a consulta em andamento e não gera arquivo pela metade",
+                      "A janela de processamento mostra a tabela que está sendo exportada",
+                      "Novo dados\\TEMPOS.txt no pacote: tempo de cada etapa e tabela da exportação",
+                      "Corrigidos os acentos quebrados na janela de processamento (\"a tela não travou\")"
                   ]
 }
