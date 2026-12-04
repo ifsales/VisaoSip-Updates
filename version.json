@@ -1,26 +1,19 @@
 {
     "produto":  "VisaoSip",
-    "versao":  "1.0.1.0",
-    "data":  "2026-12-02",
-    "titulo":  "Visão SIP 1.0.1.0",
-    "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.1.0/VisaoSip_Setup_1.0.1.0.exe",
-    "arquivo":  "VisaoSip_Setup_1.0.1.0.exe",
-    "sha256":  "ba8d32f7c93bad78cb12476d0927be89f3da225a5ae24a1d232a3934de663421",
+    "versao":  "1.0.2.0",
+    "data":  "2026-12-04",
+    "titulo":  "Visão SIP 1.0.2.0",
+    "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.2.0/VisaoSip_Setup_1.0.2.0.exe",
+    "arquivo":  "VisaoSip_Setup_1.0.2.0.exe",
+    "sha256":  "9f6932bdbcc7aa3beec9d00f79b08ae706fae55fb2ff7dcb2fd1556e575b4ed2",
     "portable":  {
-                     "arquivo":  "VisaoSip_Portable_1.0.1.0.zip",
-                     "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.1.0/VisaoSip_Portable_1.0.1.0.zip",
-                     "sha256":  "6ee942d4044f63ec7189ee655f1e52bf8b0b58b91152dc21f32b32b1673d9bdd"
+                     "arquivo":  "VisaoSip_Portable_1.0.2.0.zip",
+                     "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.2.0/VisaoSip_Portable_1.0.2.0.zip",
+                     "sha256":  "c093df6f2b7a07b84b297388c81df75eee3d266388d7d3f989735f437492b632"
                  },
     "obrigatoria":  true,
     "descricao":  [
-                      "Achados separados em Programação, Ajuste no sistema, Atenção e Informativo (informativos ocultos, com opção para mostrar)",
-                      "Duplo clique ou Enter no achado abre a explicação: o que significa, onde pode dar problema, onde verificar e onde corrigir",
-                      "Passos de \"onde verificar\" clicáveis para marcar o que já foi conferido",
-                      "13º: aponta o teto que cortou a mais no adiantamento e não foi devolvido no fechamento",
-                      "13º: aponta o fixo com valor informado que ficou fora da base (13º não gerado)",
-                      "13º: aponta o evento levado inteiro no adiantamento que some do fechamento (ex.: pensão)",
-                      "Aponta valores gravados com fração de centavo (diferença de centavos na integração contábil)",
-                      "Pacote do chamado leva o fonte das procedures que não estão no SIPDEF",
-                      "Mensagens do SIP durante a gravação não se perdem mais em bases muito movimentadas"
+                      "Novo botão \"Desempenho do banco\": cache, transações presas, conexões, versão do SIP e tempo dos cálculos gerais por mês, com explicação de cada indicador",
+                      "Exportação do pacote volta a ser rápida: o desempenho do banco só vai no arquivo do chamado ao marcar \"Incluir desempenho do banco\""
                   ]
 }
