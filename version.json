@@ -1,19 +1,19 @@
 {
     "produto":  "VisaoSip",
-    "versao":  "1.0.2.0",
+    "versao":  "1.0.3.0",
     "data":  "2026-12-04",
-    "titulo":  "Visão SIP 1.0.2.0",
-    "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.2.0/VisaoSip_Setup_1.0.2.0.exe",
-    "arquivo":  "VisaoSip_Setup_1.0.2.0.exe",
-    "sha256":  "9f6932bdbcc7aa3beec9d00f79b08ae706fae55fb2ff7dcb2fd1556e575b4ed2",
+    "titulo":  "Visão SIP 1.0.3.0",
+    "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.3.0/VisaoSip_Setup_1.0.3.0.exe",
+    "arquivo":  "VisaoSip_Setup_1.0.3.0.exe",
+    "sha256":  "6af401c13c9d151ffa68c533619fc283ae1ae42a2bbb774a35ae89d87b3cc214",
     "portable":  {
-                     "arquivo":  "VisaoSip_Portable_1.0.2.0.zip",
-                     "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.2.0/VisaoSip_Portable_1.0.2.0.zip",
-                     "sha256":  "c093df6f2b7a07b84b297388c81df75eee3d266388d7d3f989735f437492b632"
+                     "arquivo":  "VisaoSip_Portable_1.0.3.0.zip",
+                     "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.3.0/VisaoSip_Portable_1.0.3.0.zip",
+                     "sha256":  "ad0ddc94908c6d9edfcaa1fd215ab5db39ccf2f0ea3a543f0f453947e7895103"
                  },
     "obrigatoria":  true,
     "descricao":  [
-                      "Novo botão \"Desempenho do banco\": cache, transações presas, conexões, versão do SIP e tempo dos cálculos gerais por mês, com explicação de cada indicador",
-                      "Exportação do pacote volta a ser rápida: o desempenho do banco só vai no arquivo do chamado ao marcar \"Incluir desempenho do banco\""
+                      "Exportar relatórios roda em segundo plano: a tela não trava mais durante a exportação",
+                      "Janela de processamento na exportação, com a etapa atual (tabelas do SIP, desempenho do banco, relatórios, compactação) e o tempo decorrido"
                   ]
 }
