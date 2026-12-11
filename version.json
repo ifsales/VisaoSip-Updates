@@ -1,21 +1,21 @@
 {
     "produto":  "VisaoSip",
-    "versao":  "1.0.5.0",
+    "versao":  "1.0.5.1",
     "data":  "2026-12-11",
-    "titulo":  "Visão SIP 1.0.5.0",
-    "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.5.0/VisaoSip_Setup_1.0.5.0.exe",
-    "arquivo":  "VisaoSip_Setup_1.0.5.0.exe",
-    "sha256":  "853d0f26af46c6343d2b75d4009369bd9be8927531ff792eae9adabe44d818fc",
+    "titulo":  "Visão SIP 1.0.5.1",
+    "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.5.1/VisaoSip_Setup_1.0.5.1.exe",
+    "arquivo":  "VisaoSip_Setup_1.0.5.1.exe",
+    "sha256":  "97d4157459087648b87f8bd0d52085d0ba0c9789b3867d0652ebee5eee556d6f",
     "portable":  {
-                     "arquivo":  "VisaoSip_Portable_1.0.5.0.zip",
-                     "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.5.0/VisaoSip_Portable_1.0.5.0.zip",
-                     "sha256":  "15e5b2621134c39597195a90744a4360d96720230df8647ca80cc0141465ba3d"
+                     "arquivo":  "VisaoSip_Portable_1.0.5.1.zip",
+                     "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.5.1/VisaoSip_Portable_1.0.5.1.zip",
+                     "sha256":  "48c80f09a215de5d637b878fe9989b9381f1020c07c7041b510db762c38eb061"
                  },
     "obrigatoria":  true,
     "descricao":  [
-                      "Quando o SIP fica sem atividade no banco durante a gravação, o VisaoSip tira fotos do banco sozinho (travamento.txt): o que estava executando, em qual procedure e linha, se o comando estava trabalhando ou esperando registro bloqueado, e quais transações de outras estações estavam abertas",
-                      "Travamento confirmado (2 min parado ou 10 min com o comando ainda trabalhando): a gravação é finalizada sozinha, analisada e o arquivo do chamado é gerado com o desempenho do banco",
-                      "Novo achado \"Travamento\" na análise, com a conclusão das fotos (lentidão, registro bloqueado ou espera no próprio programa)",
-                      "Tempos ajustáveis no VisaoSip.ini, seção [travamento] (finalizar_parado e finalizar_trabalhando; 0 desliga)"
+                      "Novo achado \"Eventos inseridos e nunca calculados: ciclo na composição da base\": quando dois eventos da mesma folha estão um na base do outro (BASESCOMPLEVENTO), o SIP não calcula nenhum deles e os apaga. Exemplo: 965 com incidência de 13º entra na base do 911/914 e o 13º de quem tem maternidade sai zerado. O achado é de cadastro (sistema), e os itens do 13º que apontavam a programação passam a apontar esta causa",
+                      "Travamento: as fotos do banco identificam as conexões presas dentro do Firebird (executando, sem comando e sem ler páginas), com o total por programa e por IP, o atualizador (SIPDOW.exe) conectado e as transações abertas há mais de 1 hora",
+                      "\"Última procedure\" do travamento mostra só o processo do SIP (não mais o de outro sistema na mesma base)",
+                      "Novo achado \"Chave estrangeira sem cascade na base\": chave que no padrão do SIP tem ON UPDATE CASCADE e na base do cliente está sem (pode travar o SIP ao alterar o cadastro)"
                   ]
 }
