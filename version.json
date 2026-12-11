@@ -1,22 +1,21 @@
 {
     "produto":  "VisaoSip",
-    "versao":  "1.0.4.0",
-    "data":  "2026-12-04",
-    "titulo":  "Visão SIP 1.0.4.0",
-    "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.4.0/VisaoSip_Setup_1.0.4.0.exe",
-    "arquivo":  "VisaoSip_Setup_1.0.4.0.exe",
-    "sha256":  "88d46eeb3d245a477db4b3279a887387f6f9b14dda770e1c6a01ee16736c2a6e",
+    "versao":  "1.0.5.0",
+    "data":  "2026-12-11",
+    "titulo":  "Visão SIP 1.0.5.0",
+    "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.5.0/VisaoSip_Setup_1.0.5.0.exe",
+    "arquivo":  "VisaoSip_Setup_1.0.5.0.exe",
+    "sha256":  "853d0f26af46c6343d2b75d4009369bd9be8927531ff792eae9adabe44d818fc",
     "portable":  {
-                     "arquivo":  "VisaoSip_Portable_1.0.4.0.zip",
-                     "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.4.0/VisaoSip_Portable_1.0.4.0.zip",
-                     "sha256":  "37664b8adee07b6e07fb8764f4f7ed4946ae568f3c115d4ae8384c12e036c02a"
+                     "arquivo":  "VisaoSip_Portable_1.0.5.0.zip",
+                     "download":  "https://github.com/ifsales/VisaoSip-Updates/releases/download/v1.0.5.0/VisaoSip_Portable_1.0.5.0.zip",
+                     "sha256":  "15e5b2621134c39597195a90744a4360d96720230df8647ca80cc0141465ba3d"
                  },
     "obrigatoria":  true,
     "descricao":  [
-                      "A exportação não lê mais o SIPDEF.FDB: vai só a lista das procedures executadas (dados\\PROCEDURES.csv), o que deixava a exportação lenta por vários minutos",
-                      "Botão Cancelar na janela de processamento: interrompe a consulta em andamento e não gera arquivo pela metade",
-                      "A janela de processamento mostra a tabela que está sendo exportada",
-                      "Novo dados\\TEMPOS.txt no pacote: tempo de cada etapa e tabela da exportação",
-                      "Corrigidos os acentos quebrados na janela de processamento (\"a tela não travou\")"
+                      "Quando o SIP fica sem atividade no banco durante a gravação, o VisaoSip tira fotos do banco sozinho (travamento.txt): o que estava executando, em qual procedure e linha, se o comando estava trabalhando ou esperando registro bloqueado, e quais transações de outras estações estavam abertas",
+                      "Travamento confirmado (2 min parado ou 10 min com o comando ainda trabalhando): a gravação é finalizada sozinha, analisada e o arquivo do chamado é gerado com o desempenho do banco",
+                      "Novo achado \"Travamento\" na análise, com a conclusão das fotos (lentidão, registro bloqueado ou espera no próprio programa)",
+                      "Tempos ajustáveis no VisaoSip.ini, seção [travamento] (finalizar_parado e finalizar_trabalhando; 0 desliga)"
                   ]
 }
